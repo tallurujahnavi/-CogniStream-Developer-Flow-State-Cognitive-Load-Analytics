@@ -1,5 +1,15 @@
 """API extraction modules for GitHub, Jira, Slack, and VSCode Activity Watch."""
 
+from cognistream.ingestion.github_extractor import (
+    extract_github_events,
+    write_github_payload,
+)
+from cognistream.ingestion.io import sample_timestamp_in_window, write_raw_payload
+from cognistream.ingestion.jira_extractor import (
+    build_sprint_metadata,
+    extract_jira_events,
+    write_jira_payload,
+)
 from cognistream.ingestion.roster import (
     WorkWindow,
     generate_daily_schedule,
@@ -30,8 +40,15 @@ __all__ = [
     "SlackEvent",
     "VSCodeActivityEvent",
     "WorkWindow",
+    "build_sprint_metadata",
+    "extract_github_events",
+    "extract_jira_events",
     "generate_daily_schedule",
     "generate_developer_roster",
     "get_team_developers",
     "parse_event",
+    "sample_timestamp_in_window",
+    "write_github_payload",
+    "write_jira_payload",
+    "write_raw_payload",
 ]
