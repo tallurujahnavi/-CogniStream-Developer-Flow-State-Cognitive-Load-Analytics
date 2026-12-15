@@ -1,0 +1,1 @@
+"""CogniStream Data Analytics package."""
