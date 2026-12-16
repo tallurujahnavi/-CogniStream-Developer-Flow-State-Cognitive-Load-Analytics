@@ -28,6 +28,14 @@ from cognistream.ingestion.schemas import (
     VSCodeActivityEvent,
     parse_event,
 )
+from cognistream.ingestion.slack_extractor import (
+    extract_slack_events,
+    write_slack_payload,
+)
+from cognistream.ingestion.vscode_extractor import (
+    extract_vscode_events,
+    write_vscode_payload,
+)
 
 __all__ = [
     "BaseTelemetryEvent",
@@ -43,6 +51,8 @@ __all__ = [
     "build_sprint_metadata",
     "extract_github_events",
     "extract_jira_events",
+    "extract_slack_events",
+    "extract_vscode_events",
     "generate_daily_schedule",
     "generate_developer_roster",
     "get_team_developers",
@@ -51,4 +61,6 @@ __all__ = [
     "write_github_payload",
     "write_jira_payload",
     "write_raw_payload",
+    "write_slack_payload",
+    "write_vscode_payload",
 ]
