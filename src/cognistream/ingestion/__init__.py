@@ -16,6 +16,11 @@ from cognistream.ingestion.roster import (
     generate_developer_roster,
     get_team_developers,
 )
+from cognistream.ingestion.runner import (
+    run_daily_ingestion,
+    run_source_extraction,
+    write_ingestion_manifest,
+)
 from cognistream.ingestion.schemas import (
     BaseTelemetryEvent,
     DeveloperEvent,
@@ -57,8 +62,11 @@ __all__ = [
     "generate_developer_roster",
     "get_team_developers",
     "parse_event",
+    "run_daily_ingestion",
+    "run_source_extraction",
     "sample_timestamp_in_window",
     "write_github_payload",
+    "write_ingestion_manifest",
     "write_jira_payload",
     "write_raw_payload",
     "write_slack_payload",
