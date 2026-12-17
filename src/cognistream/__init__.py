@@ -1,6 +1,13 @@
 """CogniStream: Developer Flow State & Cognitive Load Analytics."""
 
 from cognistream.config import CogniStreamConfig
+from cognistream.generator import (
+    SessionProfile,
+    generate_synthetic_session,
+    generate_synthetic_sessions,
+    session_to_dict,
+    write_sessions_jsonl,
+)
 from cognistream.ingestion import (
     IngestionError,
     event_from_dict,
@@ -26,17 +33,22 @@ __all__ = [
     "DeveloperSession",
     "EventType",
     "IngestionError",
+    "SessionProfile",
     "TelemetryEvent",
     "ValidationError",
     "assert_valid_event",
     "assert_valid_session",
     "event_from_dict",
+    "generate_synthetic_session",
+    "generate_synthetic_sessions",
     "group_events_into_sessions",
     "load_events_from_jsonl",
     "load_session_from_json",
     "parse_timestamp",
     "session_from_dict",
+    "session_to_dict",
     "validate_event",
     "validate_session",
+    "write_sessions_jsonl",
     "__version__",
 ]
