@@ -18,6 +18,7 @@ from cognistream.ingestion import (
     session_from_dict,
 )
 from cognistream.models import DeveloperSession, EventType, TelemetryEvent
+from cognistream.storage import SessionRepository
 from cognistream.validation import (
     ValidationError,
     assert_valid_event,
@@ -34,6 +35,7 @@ __all__ = [
     "EventType",
     "IngestionError",
     "SessionProfile",
+    "SessionRepository",
     "TelemetryEvent",
     "ValidationError",
     "assert_valid_event",
