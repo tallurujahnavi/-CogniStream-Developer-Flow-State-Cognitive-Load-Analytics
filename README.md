@@ -43,3 +43,33 @@ cd -CogniStream-Developer-Flow-State-Cognitive-Load-Analytics
 # Switch to the development branch
 git checkout sasi
 ```
+
+## Week 1 Usage Examples
+
+```python
+from cognistream import (
+    CogniStreamConfig,
+    SessionProfile,
+    SessionRepository,
+    assert_valid_session,
+    generate_synthetic_session,
+)
+
+# 1. Load configuration and generate a synthetic session
+config = CogniStreamConfig.from_env()
+session = generate_synthetic_session(profile=SessionProfile.DEEP_FLOW, seed=42)
+assert_valid_session(session, config)
+
+# 2. Persist and query sessions in SQLite
+with SessionRepository(config.db_path) as repo:
+    repo.save_session(session)
+    stored = repo.get_session(session.session_id)
+    print(f"Loaded {stored.session_id} with {stored.event_count} events")
+```
+
+## Running Tests
+
+```powershell
+$env:PYTHONPATH = "src"
+python -m unittest discover -s tests -v
+```
