@@ -1,6 +1,11 @@
 """CogniStream: Developer Flow State & Cognitive Load Analytics."""
 
 from cognistream.config import CogniStreamConfig
+from cognistream.detectors import (
+    ContextSwitchEvent,
+    ContextSwitchSummary,
+    detect_context_switches,
+)
 from cognistream.generator import (
     SessionProfile,
     generate_synthetic_session,
@@ -31,6 +36,8 @@ __version__ = "0.1.0"
 
 __all__ = [
     "CogniStreamConfig",
+    "ContextSwitchEvent",
+    "ContextSwitchSummary",
     "DeveloperSession",
     "EventType",
     "IngestionError",
@@ -40,6 +47,7 @@ __all__ = [
     "ValidationError",
     "assert_valid_event",
     "assert_valid_session",
+    "detect_context_switches",
     "event_from_dict",
     "generate_synthetic_session",
     "generate_synthetic_sessions",
