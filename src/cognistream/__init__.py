@@ -4,7 +4,10 @@ from cognistream.config import CogniStreamConfig
 from cognistream.detectors import (
     ContextSwitchEvent,
     ContextSwitchSummary,
+    FocusBlock,
+    FocusBlockSummary,
     detect_context_switches,
+    detect_focus_blocks,
 )
 from cognistream.generator import (
     SessionProfile,
@@ -40,6 +43,8 @@ __all__ = [
     "ContextSwitchSummary",
     "DeveloperSession",
     "EventType",
+    "FocusBlock",
+    "FocusBlockSummary",
     "IngestionError",
     "SessionProfile",
     "SessionRepository",
@@ -48,6 +53,7 @@ __all__ = [
     "assert_valid_event",
     "assert_valid_session",
     "detect_context_switches",
+    "detect_focus_blocks",
     "event_from_dict",
     "generate_synthetic_session",
     "generate_synthetic_sessions",
