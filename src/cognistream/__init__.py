@@ -26,6 +26,7 @@ from cognistream.ingestion import (
     session_from_dict,
 )
 from cognistream.models import DeveloperSession, EventType, TelemetryEvent
+from cognistream.scoring import CognitiveLoadBreakdown, score_cognitive_load
 from cognistream.storage import SessionRepository
 from cognistream.validation import (
     ValidationError,
@@ -39,6 +40,7 @@ __version__ = "0.1.0"
 
 __all__ = [
     "CogniStreamConfig",
+    "CognitiveLoadBreakdown",
     "ContextSwitchEvent",
     "ContextSwitchSummary",
     "DeveloperSession",
@@ -61,6 +63,7 @@ __all__ = [
     "load_events_from_jsonl",
     "load_session_from_json",
     "parse_timestamp",
+    "score_cognitive_load",
     "session_from_dict",
     "session_to_dict",
     "validate_event",
