@@ -1,0 +1,7 @@
+hypothesis,test_name,statistic,p_value,group_a_mean,group_b_mean,decision_alpha_0_05
+H1: High context switches (>=9) increase Cognitive Load Score,Welch t-test,41.7706,7.69e-293,55.317,41.805,Reject H0 (Significant)
+H1b: High context switches (>=9) vs Low (<9) Cognitive Load,Mann-Whitney U,2443669.0,1.24e-267,54.85,41.51,Reject H0 (Significant)
+H2: High context switches (>=9) reduce Flow-State achievement,Chi-Square Independence,404.7644,5.056e-90,0.177,0.52,Reject H0 (Significant)
+H3: Midweek (Tue-Thu) has higher meeting load than Mon/Fri,Welch t-test,12.4081,1.976e-34,110.55,88.17,Reject H0 (Significant)
+H4: Mean Cognitive Load Score differs across role_level,One-way ANOVA,429.0004,3.184e-237,46.908,11.216,Reject H0 (Significant)
+H5: Flow-State achievement varies across work_mode,Chi-Square Independence,2.9521,0.2285,0.405,0.376,Fail to Reject H0
